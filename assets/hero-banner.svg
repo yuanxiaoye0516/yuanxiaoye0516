@@ -1,116 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="原乐 Nokto — OVERCLOCK 03/Ag">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="原乐 Nokto — 03/Ag // OVERCLOCK">
   <defs>
-    <linearGradient id="midnightBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080F24"/>
-      <stop offset="56%" stop-color="#0E1C46"/>
-      <stop offset="100%" stop-color="#080F24"/>
+    <!-- Seamless C1 Silver-Mist 海天一线 atmospheric gradient (zero hard horizon line) -->
+    <linearGradient id="mistSea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9AA9BF"/>
+      <stop offset="44%" stop-color="#CFD7E3"/>
+      <stop offset="68%" stop-color="#E6ECF3"/>
+      <stop offset="86%" stop-color="#CFD7E3"/>
+      <stop offset="100%" stop-color="#A6B4C8"/>
     </linearGradient>
-    <linearGradient id="chromeBand" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F5F7FA"/>
-      <stop offset="48%" stop-color="#BCC5D1"/>
-      <stop offset="100%" stop-color="#7E8DA3"/>
+    <linearGradient id="trunkSilver" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1E2D4D"/>
+      <stop offset="45%" stop-color="#BCC5D1"/>
+      <stop offset="100%" stop-color="#F5F7FA"/>
     </linearGradient>
-    <radialGradient id="electricHalo" cx="76%" cy="54%" r="34%">
-      <stop offset="0%" stop-color="#0029E8" stop-opacity="0.62"/>
-      <stop offset="55%" stop-color="#0029E8" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#080F24" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="redGlow" cx="77%" cy="18%" r="14%">
-      <stop offset="0%" stop-color="#FF2435" stop-opacity="0.58"/>
-      <stop offset="100%" stop-color="#FF2435" stop-opacity="0"/>
-    </radialGradient>
   </defs>
 
-  <!-- Dominant Chrome Silver structural frame -->
-  <rect width="1200" height="320" fill="#BCC5D1"/>
-  <!-- Deconstructed diagonal chamfered Midnight optical viewport -->
-  <polygon points="0,0 1168,0 1192,24 1192,296 1168,320 24,320 0,296" fill="url(#midnightBg)" transform="translate(4,0)"/>
-  <polygon points="0,0 560,0 486,320 0,320" fill="#BCC5D1" fill-opacity="0.09"/>
-  <rect x="4" y="0" width="1192" height="320" fill="url(#electricHalo)"/>
-  <rect x="4" y="0" width="1192" height="320" fill="url(#redGlow)"/>
+  <rect width="1200" height="320" fill="url(#mistSea)"/>
 
-  <!-- Giant Endfield-inspired layered watermark behind typography & tree -->
-  <text x="615" y="218" fill="#BCC5D1" fill-opacity="0.075" stroke="#F5F7FA" stroke-opacity="0.16" stroke-width="1.5" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="195" font-weight="700" text-anchor="middle" letter-spacing="28">原乐</text>
+  <!-- Fixed architectural registration hairlines -->
+  <line x1="48" y1="36" x2="1152" y2="36" stroke="#080F24" stroke-opacity="0.16" stroke-width="0.9"/>
+  <line x1="48" y1="284" x2="1152" y2="284" stroke="#080F24" stroke-opacity="0.16" stroke-width="0.9"/>
+  <rect x="48" y="34" width="24" height="4" fill="#FF2435"/>
+  <rect x="1128" y="282" width="24" height="4" fill="#0029E8"/>
 
-  <!-- Left Racing Spec Strip (OVERCLOCK color chips) -->
-  <g transform="translate(56, 42)" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" letter-spacing="1.4">
-    <rect x="0" y="0" width="10" height="10" fill="#0029E8" transform="skewX(-18)"/>
-    <text x="16" y="9" fill="#F5F7FA">01/BLUE</text>
-    <rect x="92" y="0" width="10" height="10" fill="#FF2435" transform="skewX(-18)"/>
-    <text x="108" y="9" fill="#F5F7FA">02/RED</text>
-    <rect x="176" y="0" width="10" height="10" fill="#BCC5D1" transform="skewX(-18)"/>
-    <text x="192" y="9" fill="#BCC5D1">03/Ag  //  OVERCLOCK</text>
+  <!-- Screen-flat Endfield layered monument behind tree -->
+  <text x="640" y="196" fill="#7D8CA3" fill-opacity="0.14" stroke="#080F24" stroke-opacity="0.13" stroke-width="1.2" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="190" font-weight="700" text-anchor="middle" letter-spacing="32">原乐</text>
+  <text x="640" y="254" fill="#080F24" fill-opacity="0.12" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="18">NOKTO</text>
+
+  <!-- Left minimal Midnight industrial typography -->
+  <g transform="translate(56, 68)" font-family="Cascadia Mono, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#080F24" fill-opacity="0.72">
+    <rect x="0" y="-8" width="7" height="7" fill="#0029E8" transform="skewX(-18)"/>
+    <text x="13" y="-1">01/BLUE</text>
+    <rect x="82" y="-8" width="7" height="7" fill="#FF2435" transform="skewX(-18)"/>
+    <text x="95" y="-1">02/RED</text>
+    <rect x="160" y="-8" width="7" height="7" fill="#BCC5D1" stroke="#080F24" stroke-opacity="0.4" transform="skewX(-18)"/>
+    <text x="173" y="-1">03/Ag // OVERCLOCK</text>
   </g>
 
-  <!-- Racing Red precision slash -->
-  <polygon points="54,74 128,74 122,79 54,79" fill="#FF2435"/>
-
-  <!-- Main Title: 原乐 Nokto -->
-  <text x="54" y="148" fill="#F5F7FA" font-family="Bahnschrift, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="64" font-weight="700" letter-spacing="2">
+  <text x="54" y="150" fill="#080F24" font-family="Bahnschrift, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="60" font-weight="700" letter-spacing="2">
     原乐 Nokto
   </text>
 
-  <!-- Minimal Identity & Terse Bullets (zero AI prose) -->
-  <text x="56" y="186" fill="#BCC5D1" font-family="Cascadia Mono, Consolas, monospace" font-size="13.5" letter-spacing="1.2">
+  <text x="56" y="186" fill="#080F24" fill-opacity="0.72" font-family="Cascadia Mono, Consolas, monospace" font-size="13" letter-spacing="1.2">
     材料 211 本科  //  MAT-211
   </text>
 
-  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14.5" fill="#F5F7FA" fill-opacity="0.88">
-    <line x1="56" y1="221" x2="68" y2="221" stroke="#FF2435" stroke-width="2"/>
-    <text x="76" y="226">未来主义 · 唯物主义 · 人文主义</text>
-    <line x1="56" y1="251" x2="68" y2="251" stroke="#BCC5D1" stroke-width="2"/>
-    <text x="76" y="256">崇尚理性 · 注重效率 · 思维发散 · 追求真实链接</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" fill="#080F24" fill-opacity="0.82">
+    <line x1="56" y1="220" x2="67" y2="220" stroke="#0029E8" stroke-width="1.8"/>
+    <text x="74" y="225">未来主义 · 唯物主义 · 人文主义</text>
+    <line x1="56" y1="248" x2="67" y2="248" stroke="#FF2435" stroke-width="1.8"/>
+    <text x="74" y="253">崇尚理性 · 注重效率 · 思维发散 · 真实链接</text>
   </g>
 
-  <!-- Bottom Chrome Silver hairline bar -->
-  <line x1="54" y1="286" x2="510" y2="286" stroke="url(#chromeBand)" stroke-width="1.2"/>
-  <rect x="470" y="283" width="40" height="6" fill="#0029E8"/>
-
-  <!-- Right Sculpted Chrome-Silver & Electric-Blue Glowing World Tree -->
-  <g transform="translate(918, 12)">
-    <!-- Brushed Silver Reflective Deck -->
-    <ellipse cx="0" cy="264" rx="192" ry="26" fill="#BCC5D1" fill-opacity="0.16" stroke="#F5F7FA" stroke-opacity="0.45" stroke-width="1"/>
-    <ellipse cx="0" cy="264" rx="126" ry="17" fill="#0029E8" fill-opacity="0.22" stroke="#BCC5D1" stroke-opacity="0.5" stroke-width="1"/>
-    <ellipse cx="0" cy="264" rx="58" ry="8" fill="#F5F7FA" fill-opacity="0.28"/>
-
-    <!-- Deconstructed racing orbital rings -->
-    <ellipse cx="0" cy="116" rx="146" ry="30" fill="none" stroke="#BCC5D1" stroke-opacity="0.48" stroke-width="1.2"/>
-    <path d="M -86 78 A 92 20 0 0 1 78 66" fill="none" stroke="#FF2435" stroke-width="1.6"/>
-
-    <!-- Flared roots -->
-    <g fill="none" stroke-linecap="round">
-      <path d="M -134 264 C -68 242 -26 226 -4 192" stroke="#BCC5D1" stroke-width="2.6"/>
-      <path d="M -68 272 C -32 248 -14 228 -2 192" stroke="#0029E8" stroke-width="2.2"/>
-      <path d="M 136 264 C 68 242 26 226 4 192" stroke="#BCC5D1" stroke-width="2.6"/>
-      <path d="M 70 272 C 34 248 14 228 2 192" stroke="#0029E8" stroke-width="2.2"/>
+  <!-- Right Sculpted Silver-Chrome Botanical World Tree + Soft Mirror-Water Reflection -->
+  <g transform="translate(932, 0)">
+    <!-- Reflected ghost tree in mirror sea (below y=224) -->
+    <g transform="translate(0, 448) scale(1, -0.45)" opacity="0.24" fill="none" stroke="#1E2E4F" stroke-linecap="round">
+      <path d="M 0 224 C -2 190 3 158 0 128" stroke-width="7"/>
+      <path d="M 0 128 C -34 110 -78 98 -118 70" stroke-width="3.2"/>
+      <path d="M 0 128 C 34 110 78 98 118 70" stroke-width="3.2"/>
+      <path d="M 0 128 C -42 94 -64 68 -74 44" stroke-width="2.2"/>
+      <path d="M 0 128 C 42 94 64 68 74 44" stroke-width="2.2"/>
+      <path d="M 0 128 L 0 42" stroke-width="2.8"/>
     </g>
 
-    <!-- Central optic spine + braided silver/blue trunk -->
-    <line x1="0" y1="262" x2="0" y2="48" stroke="#F5F7FA" stroke-width="2.4"/>
-    <path d="M -8 260 C -16 218 12 190 0 154" fill="none" stroke="#BCC5D1" stroke-width="3.2"/>
-    <path d="M 8 260 C 16 218 -12 190 0 154" fill="none" stroke="#F5F7FA" stroke-width="2.6"/>
-    <path d="M 0 260 C -10 218 10 190 0 154" fill="none" stroke="#0029E8" stroke-width="2.2"/>
+    <!-- Delicate water ripple ellipses (no harsh floor border) -->
+    <ellipse cx="0" cy="224" rx="58" ry="6" fill="none" stroke="#F5F7FA" stroke-opacity="0.72" stroke-width="1"/>
+    <ellipse cx="0" cy="224" rx="108" ry="11" fill="none" stroke="#F5F7FA" stroke-opacity="0.38" stroke-width="0.9"/>
 
-    <!-- Canopy branches -->
+    <!-- Fine architectural canopy ring -->
+    <ellipse cx="0" cy="112" rx="146" ry="26" fill="none" stroke="#080F24" stroke-opacity="0.22" stroke-width="0.9"/>
+    <path d="M -84 74 A 88 18 0 0 1 78 64" fill="none" stroke="#FF2435" stroke-opacity="0.65" stroke-width="1.2"/>
+
+    <!-- Sculpted flared fluted trunk -->
+    <path d="M -28 225 C -14 212 -10 182 -5 130 L 5 130 C 10 182 14 212 28 225 Z" fill="url(#trunkSilver)" stroke="#080F24" stroke-opacity="0.25" stroke-width="0.8"/>
+    <!-- Inlaid Electric Blue optical vein -->
+    <path d="M -10 225 C -2 195 5 162 0 130" fill="none" stroke="#0029E8" stroke-width="1.4"/>
+
+    <!-- Multi-tier fine chrome branches -->
     <g fill="none" stroke-linecap="round">
-      <path d="M 0 154 C -40 132 -90 120 -132 84" stroke="#F5F7FA" stroke-width="2.6"/>
-      <path d="M 0 154 C 40 132 88 116 128 80" stroke="#F5F7FA" stroke-width="2.6"/>
-      <path d="M 0 154 C -46 112 -74 88 -76 58" stroke="#0029E8" stroke-width="2.2"/>
-      <path d="M 0 154 C 48 112 72 88 80 56" stroke="#0029E8" stroke-width="2.2"/>
-      <path d="M -132 84 L -168 62" stroke="#BCC5D1" stroke-width="1.3"/>
-      <path d="M 128 80 L 164 58" stroke="#BCC5D1" stroke-width="1.3"/>
+      <path d="M 0 132 C -36 112 -82 98 -124 68" stroke="#1E2C49" stroke-width="2.8"/>
+      <path d="M 0 132 C -36 112 -82 98 -124 68" stroke="#DCE3EC" stroke-width="1.4"/>
+      <path d="M 0 132 C 36 112 82 98 124 68" stroke="#1E2C49" stroke-width="2.8"/>
+      <path d="M 0 132 C 36 112 82 98 124 68" stroke="#DCE3EC" stroke-width="1.4"/>
+      <path d="M 0 130 C -40 94 -66 70 -78 46" stroke="#BCC5D1" stroke-width="2"/>
+      <path d="M 0 130 C 40 94 66 70 78 46" stroke="#BCC5D1" stroke-width="2"/>
+      <path d="M 0 130 L 0 40" stroke="#1E2C49" stroke-width="2.4"/>
+      <path d="M 0 130 L 0 40" stroke="#F5F7FA" stroke-width="1.2"/>
+      <!-- Filigree sub-twigs -->
+      <path d="M -82 92 L -112 52 M -124 68 L -156 54 M -124 68 L -108 40" stroke="#1E2C49" stroke-opacity="0.55" stroke-width="1"/>
+      <path d="M 82 92 L 112 52 M 124 68 L 156 54 M 124 68 L 108 40" stroke="#1E2C49" stroke-opacity="0.55" stroke-width="1"/>
+      <path d="M -48 80 L -32 42 M 48 80 L 32 42" stroke="#0029E8" stroke-opacity="0.65" stroke-width="0.9"/>
     </g>
 
-    <!-- Node diamonds -->
-    <polygon points="0,145 9,154 0,163 -9,154" fill="#F5F7FA" stroke="#0029E8" stroke-width="2"/>
-    <polygon points="-132,78 -126,84 -132,90 -138,84" fill="#F5F7FA"/>
-    <polygon points="128,74 134,80 128,86 122,80" fill="#F5F7FA"/>
-    <circle cx="-168" cy="62" r="2.8" fill="#FF2435"/>
-    <circle cx="164" cy="58" r="2.8" fill="#FF2435"/>
-    <circle cx="0" cy="48" r="14" fill="#FF2435" fill-opacity="0.28"/>
-    <circle cx="0" cy="48" r="5" fill="#FF2435"/>
-
-    <!-- Tiny racing spec -->
-    <text x="192" y="294" fill="#BCC5D1" fill-opacity="0.72" font-family="Cascadia Mono, Consolas, monospace" font-size="10" text-anchor="end">YGGDRASIL // 00–05</text>
+    <!-- Delicate crystalline foliage buds -->
+    <g fill="#F5F7FA" fill-opacity="0.92">
+      <polygon points="-156,50 -152,54 -156,58 -160,54"/>
+      <polygon points="-112,48 -108,52 -112,56 -116,52"/>
+      <polygon points="156,50 160,54 156,58 152,54"/>
+      <polygon points="112,48 116,52 112,56 108,52"/>
+      <polygon points="-78,42 -74,46 -78,50 -82,46"/>
+      <polygon points="78,42 82,46 78,50 74,46"/>
+    </g>
+    <!-- Watchmaker pinpoint beacons -->
+    <polygon points="0,124 5,130 0,136 -5,130" fill="#FF2435"/>
+    <circle cx="0" cy="130" r="11" fill="none" stroke="#080F24" stroke-opacity="0.45" stroke-width="0.8"/>
+    <polygon points="0,35 4,40 0,45 -4,40" fill="#FF2435"/>
+    <circle cx="0" cy="40" r="9" fill="none" stroke="#080F24" stroke-opacity="0.4" stroke-width="0.8"/>
+    <circle cx="-124" cy="68" r="3" fill="#0029E8"/>
+    <circle cx="124" cy="68" r="3" fill="#0029E8"/>
   </g>
 </svg>
