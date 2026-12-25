@@ -1,111 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="原乐 · Yuanle — Materials Science x Interactive Systems">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="原乐 Nokto — 材料 211 本科 · 理性世界树">
   <defs>
-    <radialGradient id="warmGlow" cx="77%" cy="46%" r="34%">
-      <stop offset="0%" stop-color="#c89b54" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#c89b54" stop-opacity="0"/>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040918"/>
+      <stop offset="50%" stop-color="#091a3d"/>
+      <stop offset="100%" stop-color="#050c20"/>
+    </linearGradient>
+    <radialGradient id="blueHalo" cx="76%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="minorGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ddd7cc" stroke-opacity="0.055" stroke-width="1"/>
+    <radialGradient id="redSpark" cx="76%" cy="22%" r="16%">
+      <stop offset="0%" stop-color="#ff2547" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ff2547" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silverTxt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#d2e1f6"/>
+      <stop offset="100%" stop-color="#8ab8f5"/>
+    </linearGradient>
+    <linearGradient id="trunkGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="55%" stop-color="#c9dcf7"/>
+      <stop offset="100%" stop-color="#ff2547"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#7ea8eb" stroke-opacity="0.08" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <!-- Mineral Darkroom obsidian ground (#121316) -->
-  <rect width="1200" height="300" rx="14" fill="#121316"/>
-  <rect width="1200" height="300" rx="14" fill="url(#minorGrid)"/>
-  <rect width="1200" height="300" rx="14" fill="url(#warmGlow)"/>
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="13.5" fill="none" stroke="#ddd7cc" stroke-opacity="0.16"/>
+  <rect width="1200" height="320" rx="14" fill="url(#sky)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#blueHalo)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#redSpark)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="13.5" fill="none" stroke="#bcd3f5" stroke-opacity="0.26"/>
 
-  <!-- Subtle left copper hairline -->
-  <line x1="64" y1="54" x2="112" y2="54" stroke="#c89b54" stroke-width="1.5"/>
-  <text x="124" y="58" fill="#c89b54" font-family="Cascadia Mono, Consolas, monospace" font-size="11.5" letter-spacing="1.6">
-    SHANGHAI · MATERIALS &#215; INTERACTIVE AI
+  <!-- Crimson corner reticle marks -->
+  <path d="M 1 28 L 1 1 L 28 1" fill="none" stroke="#ff2547" stroke-width="2"/>
+  <path d="M 1172 319 L 1199 319 L 1199 292" fill="none" stroke="#ff2547" stroke-width="2"/>
+
+  <!-- Left Editorial Identity (strictly minimal) -->
+  <circle cx="68" cy="60" r="4" fill="#ff2547"/>
+  <text x="82" y="64" fill="#9cc2f5" font-family="Cascadia Mono, Consolas, monospace" font-size="12" letter-spacing="1.8">
+    材料 211 本科  //  FUTURISM · RATIONALISM · HUMANISM
   </text>
 
-  <!-- Editorial Serif Title -->
-  <text x="64" y="132" fill="#ddd7cc" font-family="Noto Serif SC, Songti SC, STSong, Georgia, Times New Roman, serif" font-size="56" font-weight="600" letter-spacing="3">
-    原乐 · Yuanle
-  </text>
-  <text x="64" y="176" fill="#ddd7cc" fill-opacity="0.88" font-family="Noto Serif SC, Songti SC, Georgia, serif" font-size="21">
-    把抽象物理机制与多 AI 协作，拆成看得见、拧得动的现场。
-  </text>
-  <text x="64" y="216" fill="#8a857b" font-family="Cascadia Mono, Consolas, monospace" font-size="12.5" letter-spacing="0.4">
-    Shanghai University · New Energy Materials &amp; Devices · @yuanxiaoye0516
+  <text x="64" y="142" fill="url(#silverTxt)" font-family="Bahnschrift, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="60" font-weight="700" letter-spacing="2">
+    原乐 Nokto
   </text>
 
-  <!-- Quiet semantic legend (1px mineral rules, zero neon) -->
-  <g font-family="Cascadia Mono, Consolas, monospace" font-size="11">
-    <circle cx="69" cy="252" r="3.5" fill="#c89b54"/>
-    <text x="80" y="256" fill="#8a857b">3D Physics</text>
+  <text x="64" y="192" fill="#c9d8ed" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="20">
+    拆解客观机制 · 发散跨界造物 · 高效率工具与真实的人际连接
+  </text>
 
-    <circle cx="176" cy="252" r="3.5" fill="#689886"/>
-    <text x="187" y="256" fill="#8a857b">Multi-Agent Harness</text>
+  <g font-family="Cascadia Mono, Consolas, monospace" font-size="11.5">
+    <rect x="64" y="232" width="124" height="28" fill="#0d234d" stroke="#7ea8eb" stroke-opacity="0.45"/>
+    <text x="126" y="250" fill="#dbeafe" text-anchor="middle">3D Interactive</text>
 
-    <circle cx="348" cy="252" r="3.5" fill="#b86b58"/>
-    <text x="359" y="256" fill="#8a857b">Scientific Tooling</text>
+    <rect x="198" y="232" width="132" height="28" fill="#0d234d" stroke="#7ea8eb" stroke-opacity="0.45"/>
+    <text x="264" y="250" fill="#dbeafe" text-anchor="middle">AI for Materials</text>
 
-    <circle cx="512" cy="252" r="3.5" fill="#88769e"/>
-    <text x="523" y="256" fill="#8a857b">Local-First</text>
+    <rect x="340" y="232" width="130" height="28" fill="#0d234d" stroke="#7ea8eb" stroke-opacity="0.45"/>
+    <text x="405" y="250" fill="#dbeafe" text-anchor="middle">Agent Harness</text>
+
+    <rect x="480" y="232" width="114" height="28" fill="#2d0c1b" stroke="#ff2547" stroke-opacity="0.72"/>
+    <text x="537" y="250" fill="#ffc2ce" text-anchor="middle">Real Link</text>
   </g>
 
-  <!-- Right side: Silicon lattice wireframe + Energy-Band Vernier ruler -->
-  <g stroke="#ddd7cc" stroke-opacity="0.14" stroke-width="1" fill="none">
-    <circle cx="888" cy="150" r="96" stroke-dasharray="2 6"/>
-    <line x1="1034" y1="68" x2="1034" y2="232"/>
-    <line x1="1034" y1="90" x2="1042" y2="90"/>
-    <line x1="1034" y1="120" x2="1038" y2="120"/>
-    <line x1="1034" y1="150" x2="1044" y2="150"/>
-    <line x1="1034" y1="180" x2="1038" y2="180"/>
-    <line x1="1034" y1="210" x2="1042" y2="210"/>
-  </g>
+  <!-- Right 3D-Projected Silver-Blue World Tree -->
+  <g transform="translate(918, 16)">
+    <!-- Polar horizon ellipses -->
+    <ellipse cx="0" cy="252" rx="184" ry="30" fill="none" stroke="#60a5fa" stroke-opacity="0.34" stroke-width="1"/>
+    <ellipse cx="0" cy="252" rx="116" ry="18" fill="none" stroke="#c9dcf7" stroke-opacity="0.28" stroke-width="1"/>
+    <ellipse cx="0" cy="252" rx="54" ry="9" fill="none" stroke="#ff2547" stroke-opacity="0.5" stroke-width="1"/>
 
-  <!-- Covalent bond lattice -->
-  <g stroke="#b4ada2" stroke-opacity="0.28" stroke-width="1.2">
-    <line x1="818" y1="112" x2="884" y2="94"/>
-    <line x1="884" y1="94" x2="952" y2="126"/>
-    <line x1="818" y1="112" x2="836" y2="184"/>
-    <line x1="884" y1="94" x2="888" y2="154"/>
-    <line x1="836" y1="184" x2="888" y2="154"/>
-    <line x1="888" y1="154" x2="952" y2="126"/>
-    <line x1="888" y1="154" x2="942" y2="206"/>
-    <line x1="836" y1="184" x2="942" y2="206"/>
-    <line x1="952" y1="126" x2="942" y2="206"/>
-    <line x1="888" y1="154" x2="848" y2="66"/>
-    <line x1="888" y1="154" x2="914" y2="236"/>
-  </g>
+    <!-- Orbital canopy rings -->
+    <ellipse cx="0" cy="118" rx="146" ry="34" fill="none" stroke="#9ec5fe" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 6"/>
+    <ellipse cx="0" cy="82" rx="88" ry="20" fill="none" stroke="#ff2547" stroke-opacity="0.36" stroke-width="1"/>
 
-  <!-- Lattice nodes: Si stone, P donor celadon + ochre electron, B acceptor plum + terracotta hole -->
-  <circle cx="818" cy="112" r="5" fill="#706b63"/>
-  <circle cx="884" cy="94" r="6" fill="#706b63"/>
-  <circle cx="952" cy="126" r="5" fill="#706b63"/>
-  <circle cx="836" cy="184" r="5.5" fill="#706b63"/>
-  <circle cx="942" cy="206" r="5" fill="#706b63"/>
-  <circle cx="848" cy="66" r="4" fill="#6e8e99"/>
-  <circle cx="914" cy="236" r="4" fill="#706b63"/>
+    <!-- Root conduits -->
+    <g fill="none" stroke="#5f97e8" stroke-opacity="0.55" stroke-width="1.4">
+      <path d="M -146 254 C -74 236 -30 220 -4 188"/>
+      <path d="M -78 264 C -36 244 -18 224 -2 190"/>
+      <path d="M 142 254 C 72 236 30 220 4 188"/>
+      <path d="M 80 264 C 38 244 18 224 2 190"/>
+      <path d="M 0 266 L 0 186"/>
+    </g>
 
-  <!-- Donor P site -->
-  <circle cx="888" cy="154" r="17" fill="none" stroke="#689886" stroke-opacity="0.55" stroke-width="1"/>
-  <circle cx="888" cy="154" r="8.5" fill="#689886"/>
-  <circle cx="905" cy="150" r="2.8" fill="#c89b54"/>
+    <!-- Twisted silver-blue trunk -->
+    <path d="M -7 248 C -14 210 10 184 0 154" fill="none" stroke="#8ab8f5" stroke-width="2.4"/>
+    <path d="M 7 248 C 14 210 -10 184 0 154" fill="none" stroke="#eef4ff" stroke-width="2.4"/>
+    <path d="M 0 248 L 0 154" fill="none" stroke="url(#trunkGrad)" stroke-width="2"/>
 
-  <!-- Acceptor B site -->
-  <circle cx="836" cy="184" r="13.5" fill="none" stroke="#b86b58" stroke-dasharray="3 3" stroke-width="1.2"/>
-  <circle cx="836" cy="184" r="6.5" fill="#88769e"/>
+    <!-- Divergent canopy branches -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 0 154 C -38 134 -88 122 -128 88" stroke="#dbeafe" stroke-width="2.1"/>
+      <path d="M 0 154 C 38 134 86 118 126 84" stroke="#dbeafe" stroke-width="2.1"/>
+      <path d="M 0 154 C -48 112 -74 88 -74 58" stroke="#7dd3fc" stroke-width="1.5"/>
+      <path d="M 0 154 C 48 112 72 90 78 58" stroke="#7dd3fc" stroke-width="1.5"/>
+      <path d="M 0 154 L 0 50" stroke="#eef5ff" stroke-width="2.2"/>
 
-  <!-- Band diagram lines -->
-  <g font-family="Georgia, Times New Roman, serif" font-size="11.5">
-    <line x1="1052" y1="90" x2="1124" y2="90" stroke="#c89b54" stroke-width="1.6"/>
-    <text x="1132" y="94" fill="#c89b54">Ec</text>
+      <!-- Secondary twigs -->
+      <path d="M -128 88 L -162 66" stroke="#60a5fa" stroke-width="1.1"/>
+      <path d="M -128 88 L -116 54" stroke="#60a5fa" stroke-width="1.1"/>
+      <path d="M 126 84 L 160 62" stroke="#60a5fa" stroke-width="1.1"/>
+      <path d="M 126 84 L 114 48" stroke="#60a5fa" stroke-width="1.1"/>
+    </g>
 
-    <line x1="1052" y1="112" x2="1124" y2="112" stroke="#689886" stroke-width="1.2" stroke-dasharray="4 3"/>
-    <text x="1132" y="116" fill="#689886">ED -44 meV</text>
+    <!-- Branch nodes -->
+    <circle cx="0" cy="154" r="6" fill="#eef5ff" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="-128" cy="88" r="5" fill="#dbeafe"/>
+    <circle cx="126" cy="84" r="5" fill="#dbeafe"/>
+    <circle cx="-74" cy="58" r="4" fill="#7dd3fc"/>
+    <circle cx="78" cy="58" r="4" fill="#7dd3fc"/>
+    <circle cx="-162" cy="66" r="2.8" fill="#ff2547"/>
+    <circle cx="160" cy="62" r="2.8" fill="#ff2547"/>
 
-    <line x1="1052" y1="138" x2="1124" y2="138" stroke="#c2b295" stroke-width="1.4"/>
-    <text x="1132" y="142" fill="#c2b295" font-style="italic">EF</text>
+    <!-- Crimson crown beacon -->
+    <circle cx="0" cy="50" r="14" fill="#ff2547" fill-opacity="0.24"/>
+    <circle cx="0" cy="50" r="9" fill="none" stroke="#ff2547" stroke-width="1.2"/>
+    <circle cx="0" cy="50" r="4.5" fill="#ff2547"/>
 
-    <line x1="1052" y1="188" x2="1124" y2="188" stroke="#88769e" stroke-width="1.2" stroke-dasharray="4 3"/>
-    <text x="1132" y="192" fill="#88769e">EA +45 meV</text>
-
-    <line x1="1052" y1="210" x2="1124" y2="210" stroke="#b86b58" stroke-width="1.6"/>
-    <text x="1132" y="214" fill="#b86b58">Ev</text>
+    <!-- Small coordinate tag -->
+    <text x="150" y="294" fill="#7f93b0" font-family="Cascadia Mono, Consolas, monospace" font-size="10" text-anchor="end">YGGDRASIL // 00–05</text>
   </g>
 </svg>
